@@ -6,6 +6,11 @@ This application automates the process of finding French rental properties,
 contacting agencies, and tracking communications.
 """
 
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import sys
 import logging
